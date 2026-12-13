@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Se usar este programa, cite-o conforme abaixo."
+title: "monitor-fertilizantes: importações brasileiras de fertilizantes e de nitrato de amônio a partir do Comex Stat"
+type: software
+version: 1.0.0
+doi: 10.5281/zenodo.25140913
+date-released: 2026-12-13
+repository-code: "https://github.com/canesinandroid-cyber/monitor-fertilizantes"
+license: MIT
+authors:
+  - family-names: Canesin
+    given-names: Carlos Henrique
+    orcid: "https://orcid.org/0000-0001-6956-7548"
+    affiliation: "Universidade Católica de Brasília (UCB)"
+  - family-names: Evangelho
+    given-names: Rodrigo Borges Lins
+    orcid: "https://orcid.org/0009-0003-1374-1393"
+    affiliation: "Universidade Católica de Brasília (UCB)"
+abstract: >-
+  Programa em Python que baixa da API pública do Comex Stat (MDIC) as
+  importações brasileiras de fertilizantes (capítulo 31 da NCM) e de nitrato
+  de amônio (NCM 3102.30.00), divide o período para que nenhum mês se perca,
+  registra a proveniência de cada download e calcula indicadores anuais de
+  dependência e concentração (participação das origens, HHI de origens, portos
+  e UFs, valor médio FOB por tonelada).
+keywords:
+  - fertilizantes
+  - nitrato de amônio
+  - comércio exterior
+  - Comex Stat
+  - segurança de abastecimento
+  - Brasil

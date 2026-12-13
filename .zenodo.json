@@ -1,0 +1,13 @@
+{
+  "title": "monitor-fertilizantes: importações brasileiras de fertilizantes e de nitrato de amônio a partir do Comex Stat",
+  "upload_type": "software",
+  "description": "<p>Programa em Python que baixa da API pública do Comex Stat (Ministério do Desenvolvimento, Indústria, Comércio e Serviços) as importações brasileiras de adubos e fertilizantes (capítulo 31 da NCM) e de nitrato de amônio (NCM 3102.30.00) e calcula indicadores anuais de dependência e concentração: participação das origens, índice de Herfindahl-Hirschman das origens, dos portos de despacho e das UFs importadoras, e valor médio FOB por tonelada.</p><p>A API aplica a janela de meses do período a todos os anos pedidos; o programa divide o período em blocos para que nenhum mês se perca, confere a cobertura mensal e grava um manifesto com a proveniência de cada download.</p><p>Desenvolvido no Mestrado Profissional em Governança, Tecnologia e Inovação (MGTI) da Universidade Católica de Brasília (UCB). Produto acadêmico; não expressa posição institucional das organizações a que os autores estão vinculados.</p><p><em>English: Python tool that downloads Brazilian fertilizer and ammonium nitrate imports from the public Comex Stat API and computes yearly dependence and concentration indicators.</em></p>",
+  "creators": [
+    {"name": "Canesin, Carlos Henrique", "affiliation": "Universidade Católica de Brasília (UCB)", "orcid": "0000-0001-6956-7548"},
+    {"name": "Evangelho, Rodrigo Borges Lins", "affiliation": "Universidade Católica de Brasília (UCB)", "orcid": "0009-0003-1374-1393"}
+  ],
+  "keywords": ["fertilizantes", "nitrato de amônio", "comércio exterior", "Comex Stat", "segurança de abastecimento", "Brasil"],
+  "license": "MIT",
+  "language": "por",
+  "version": "1.0.0"
+}
